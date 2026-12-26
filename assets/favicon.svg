@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SpecVerdict logo">
+  <rect width="64" height="64" rx="16" fill="#881337"/>
+  <rect x="14" y="13" width="36" height="38" rx="6" fill="#FAF8F5"/>
+  <line x1="21" y1="24" x2="43" y2="24" stroke="#1F1317" stroke-width="3" stroke-linecap="round"/>
+  <line x1="21" y1="32" x2="35" y2="32" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 42l5 5 12-11" fill="none" stroke="#881337" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
